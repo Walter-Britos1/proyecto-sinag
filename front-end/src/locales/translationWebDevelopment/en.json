@@ -1,0 +1,126 @@
+{
+    "HIGH PERFORMANCE": "HIGH PERFORMANCE",
+    "WEB DEVELOPMENT": " WEB DEVELOPMENT",
+    "WITH REACT, NODE.JS AND VITE": "WITH REACT, NODE.JS AND VITE",
+    "We create fast, scalable and customized web solutions to": "We create fast, scalable and customized web solutions to",
+    "boost your online business.": "boost your online business.",
+    "We transform ideas into Web Applications": "We transform ideas into Web Applications",
+    "HIGH IMPACT": "HIGH IMPACT",
+    "At SINAG, we develop digital solutions designed to drive the success of your business. With our expertise in cutting-edge technologies such as React, Node.js and Vite, we create web applications that are fast, secure and perfectly fast, secure and perfectly tailored to your needs.": "At SINAG, we develop digital solutions designed to drive the success of your business. With our expertise in cutting-edge technologies such as React, Node.js and Vite, we create web applications that are fast, secure and perfectly fast, secure and perfectly tailored to your needs.",
+    "From dynamic interfaces that captivate your users, to robust backends that ensure flawless performance, we specialize in turning your goals into digital realities.": "From dynamic interfaces that captivate your users, to robust backends that ensure flawless performance, we specialize in turning your goals into digital realities.",
+    "Our customized approach ensures that each project is unique, efficient and scalable, offering you tools that make a difference.": "Our customized approach ensures that each project is unique, efficient and scalable, offering you tools that make a difference.",
+    "WHY CHOOSE OUR WEB DEVELOPMENT SOLUTIONS?": "WHY CHOOSE OUR WEB DEVELOPMENT SOLUTIONS?",
+    "READY TO TAKE YOUR ONLINE PRESENCE TO THE NEXT LEVEL?": "READY TO TAKE YOUR ONLINE PRESENCE TO THE NEXT LEVEL?",
+    "CONTACT US TODAY FOR A FREE CONSULTATION.": "CONTACT US TODAY FOR A FREE CONSULTATION.",
+    "REQUEST A FREE CONSULTATION": "REQUEST A FREE CONSULTATION",
+    "adv": {
+        "advantages": [
+            {
+                "title": "SPEED AND PERFORMANCE",
+                "description": "The use of Vite and React allows for faster load times and a better user experience."
+            },
+            {
+                "title": "SCALABILITY",
+                "description": "Node.JS enables the creation of applications that can grow along with business needs."
+            },
+            {
+                "title": "CUSTOMIZED DEVELOPMENT",
+                "description": "We create customized solutions that fit exactly to the customer's requirements."
+            }
+        ]
+    },
+    "OUR SERVICES": "OUR SERVICES",
+    "REQUEST MORE INFO": "REQUEST MORE INFO",
+    "srv": {
+        "services": [
+            {
+                "title": "WEB APPLICATION DEVELOPMENT WITH REACT"
+            },
+            {
+                "title": "ROBUST BACKENDS WITH NODE.JS"
+            },
+            {
+                "title": "OPTIMIZATION AND BUNDLING WITH VITE"
+            }
+        ]
+    },
+    "Work Process": "Work Process",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "REQUIREMENTS ANALYSIS:",
+                "description": "Understanding the customer's needs."
+            },
+            {
+                "id": "2",
+                "title": "SOLUTION DESIGN:",
+                "description": "Architecture planning and application design."
+            },
+            {
+                "id": "3",
+                "title": "DEVELOPMENT:",
+                "description": "Implementation of the solution with the aforementioned technologies."
+            },
+            {
+                "id": "4",
+                "title": "TESTING AND QUALITY:",
+                "description": "Ensuring that the application works correctly and meets quality standards."
+            },
+            {
+                "id": "5",
+                "title": "DEPLOYMENT AND SUPPORT:",
+                "description": "Application launch and post-launch support."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Case study 1: Brief description of a successful project, highlighting the challenges and solutions implemented."
+            },
+            {
+                "id": "2",
+                "description": "Case Study 2: Another example of a relevant project."
+            }
+        ]
+    },
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "Thanks to the SINAG team, our online platform is faster and more efficient than ever."
+            },
+            {
+                "id": "2",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "The customized solution developed by SINAG has significantly improved our productivity."
+            },
+            {
+                "id": "3",
+                "title": "Satisfied Customer",
+                "classification": "90%",
+                "date": "24/10/2021",
+                "description": "The customized solution developed by SINAG has significantly improved our productivity."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "How long does it take to develop a web application with these technologies?",
+                "answer": "The time varies according to the complexity of the project, but generally ranges from 8 to 16 weeks."
+            },
+            {
+                "question": "Do you offer post-launch support?",
+                "answer": "Yes, we provide ongoing support to ensure the correct functioning of the application."
+            }
+        ]
+    }
+}

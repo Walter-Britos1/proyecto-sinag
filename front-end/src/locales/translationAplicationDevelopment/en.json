@@ -1,0 +1,143 @@
+{
+    "WE BRING YOUR IDEAS TO YOUR": "WE BRING YOUR IDEAS TO YOUR",
+    "YOUR CUSTOMERS' POCKETS": "YOUR CUSTOMERS' POCKETS",
+    "We develop native and cross-platform applications for iPhone,": "We develop native and cross-platform applications for iPhone,",
+    "Android and more, with a focus on innovation and performance.": "Android and more, with a focus on innovation and performance.",
+    "We develop applications that": "We develop applications that",
+    "BOOST YOUR BUSINESS": "BOOST YOUR BUSINESS",
+    "At SINAG, we transform your ideas into high-impact mobile applications that connect with your users wherever they are.": "At SINAG, we transform your ideas into high-impact mobile applications that connect with your users wherever they are.",
+    "We specialize in developing native applications for iOS and Android, as well as cross-platform solutions that combine efficiency, attractive design and cutting-edge technology.": "We specialize in developing native applications for iOS and Android, as well as cross-platform solutions that combine efficiency, attractive design and cutting-edge technology.",
+    "READY TO DEVELOP AN APP THAT MAKES A DIFFERENCE?": "READY TO DEVELOP AN APP THAT MAKES A DIFFERENCE?",
+    "WITH SINAG, YOUR IDEAS COME TO LIFE": "WITH SINAG, YOUR IDEAS COME TO LIFE",
+    "REQUEST A FREE CONSULTATION": "REQUEST A FREE CONSULTATION",
+    "WHY CHOOSE OUR APLICATIONS?": "WHY CHOOSE OUR APLICATIONS?",
+    "adv": {
+        "advantages": [
+            {
+                "title": "CUSTOMIZED DEVELOPMENT:",
+                "description": "We create unique solutions tailored to the specific needs of your business and your users."
+            },
+            {
+                "title": "NATIVE PERFORMANCE:",
+                "description": "Fast and fluid applications optimized for each platform."
+            },
+            {
+                "title": "USER-CENTERED DESIGN:",
+                "description": "Intuitive interfaces that enhance the user experience."
+            },
+            {
+                "title": "CUTTING-EDGE TECHNOLOGIES:",
+                "description": "We use modern languages and frameworks such as React Native, Swift, Kotlin and more."
+            },
+            {
+                "title": "CONTINUOUS SUPPORT:",
+                "description": "Maintenance and upgrades to ensure long-term success."
+            }
+        ]
+    },
+    "OUR SERVICES": "OUR SERVICES",
+    "REQUEST MORE INFO": "REQUEST MORE INFO",
+    "srv": {
+        "services": [
+            {
+                "title": "NATIVE APPLICATION DEVELOPMENT",
+                "description": "We create exclusive applications for iOS (Swift) and Android (Kotlin), maximizing performance on each platform."
+            },
+            {
+                "title": "MULTIPLATFORM APPLICATIONS",
+                "description": "With React Native and Flutter, we developed a single solution that works seamlessly across multiple operating systems."
+            },
+            {
+                "title": "CUSTOM UX/UI DESIGN",
+                "description": "We design attractive and functional interfaces that prioritize user experience."
+            },
+            {
+                "title": "ADVANCED INTEGRA-TIONS",
+                "description": "Connections to APIs, database, mobile payments and more."
+            },
+            {
+                "title": "TESTING AND OPTIMIZATION",
+                "description": "We guarantee bug-free applications with excellent performance."
+            }
+        ]
+    },
+    "Work Process": "Work Process",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "NEEDS ANALYSIS:",
+                "description": "We understand your objectives and the audience of your application."
+            },
+            {
+                "id": "2",
+                "title": "INITIAL DESIGN:",
+                "description": "We create wireframes and prototypes to validate the user experience."
+            },
+            {
+                "id": "3",
+                "title": "DEVELOPMENT:",
+                "description": "We implement functions and design using Kotlin, Swift and React Native."
+            },
+            {
+                "id": "4",
+                "title": "EXTENSIVE TESTING:",
+                "description": "We ensure functionality, speed and compatibility on different devices."
+            },
+            {
+                "id": "5",
+                "title": "PUBLICATION AND SUPPORT:",
+                "description": "We launch your app in App Store and Google Play and offer continuous support."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Case study 1: We developed a service booking app that reached 50,000 downloads in its first month."
+            },
+            {
+                "id": "2",
+                "description": "Case study 2: We created an e-commerce app for a local brand, achieving a 300% increase in mobile sales."
+            }
+        ]
+    },
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "SINAG brought our idea to reality with an app that our customers love."
+            },
+            {
+                "id": "2",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "08/05/2024",
+                "description": "The SINAG team not only understood our needs, but exceeded our expectations."
+            },
+            {
+                "id": "3",
+                "title": "Satisfied Customer",
+                "classification": "90%",
+                "date": "19/10/2024",
+                "description": "The SINAG team not only understood our needs, but exceeded our expectations."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "Can you develop an app for iOS and Android at the same time?",
+                "answer": "Yes, with technologies like React Native and Flutter, we develop a single solution that works on both platforms."
+            },
+            {
+                "question": "How long does it take to develop a mobile application?",
+                "answer": "The time varies according to the complexity, but generally ranges from 8 to 16 weeks."
+            }
+        ]
+    }
+}

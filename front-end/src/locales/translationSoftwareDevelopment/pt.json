@@ -1,0 +1,142 @@
+{
+    "SMART SOLUTIONS TO ": "SOLUÇÕES INTELIGENTES PARA",
+    "BOOST YOUR BUSINESS": "IMPULSIONAR SEUS NEGÓCIOS ",
+    "We develop custom software, systems and apps": "Desenvolvemos softwares, sistemas e aplicativos,",
+    "that optimize processes, increase efficiency and accelerate the": "personalizados que otimizam os processos, aumentam a eficiência e aceleram o",
+    "growth of your company.": "crescimento da sua empresa.",
+    "WE PROVIDE CUSTOM SOLUTIONS": "FORNECEMOS SOLUÇÕES PERSONALIZADAS ",
+    "for your projects.": "para seus projetos.",
+    "At SINAG, we design and develop customized technological solutions that adapt to the unique needs of your business.": "Na SINAG, projetamos e desenvolvemos soluções tecnológicas personalizadas que se adaptam às necessidades exclusivas de sua empresa.",
+    "From operations management software to integrated systems and innovative apps, we're here to help you achieve your goals.": "De software de gerenciamento de operações a sistemas integrados e aplicativos inovadores, estamos aqui para ajudá-lo a atingir suas metas.",    
+    "WHY CHOOSE OUR SOLUTIONS?": "POR QUE ESCOLHER NOSSAS SOLUÇÕES?",
+    "adv": {
+        "advantages": [
+            {
+                "title": "100% PERSONALIZADO",
+                "description": "Cada software e sistema é projetado especificamente para resolver seus desafios comerciais."
+            },
+            {
+                "title": "TECNOLOGIA MODERNA",
+                "description": "Usamos linguagens e estruturas como React, Node.JS, MongoDB, Angular e muito mais."
+            },
+            {
+                "title": "INTEGRAÇÕES COMPLEXAS",
+                "description": "Conectamos APIs, CRMs, bancos de dados e ERPs para proporcionar uma experiência perfeita."
+            },
+            {
+                "title": "SUPORTE CONTÍNUO",
+                "description": "Manutenção, upgrades e otimização para garantir o máximo desempenho."
+            }
+        ]
+    },
+    "OUR SERVICES": "OUR SERVICES",
+    "REQUEST MORE INFO": "REQUEST MORE INFO",
+    "srv": {
+        "services": [
+            {
+                "title": "DESENVOLVIMENTO DE SOFTWARE EMPRESARIAL",
+                "description": "Soluções para gerenciamento de operações, finanças, logística e muito mais."
+            },
+            {
+                "title": "APLICATIVO PARA OTIMIZAÇÃO DE PROCESSOS",
+                "description": "Automatizamos tarefas e aumentamos a produtividade com ferramentas digitais."
+            },
+            {
+                "title": "SISTEMAS DE GERENCIAMENTO PERSONALIZADOS",
+                "description": "De CRMs personalizados a sistemas de controle de estoque."
+            },
+            {
+                "title": "DESENVOLVIMENTO E INTEGRAÇÕES DE APIS",
+                "description": "Conectamos ferramentas e sistemas para melhorar a conectividade."
+            },
+            {
+                "title": "CONSULTORIA TECNOLÓGICA",
+                "description": "Identificamos oportunidades de melhoria e elaboramos estratégias tecnológicas."
+            }
+        ]
+    },
+    "Work Process": "Processo de trabalho",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "IDENTIFICAÇÃO DE NECESSIDADES:",
+                "description": "Análise aprofundada de seus processos e objetivos."
+            },
+            {
+                "id": "2",
+                "title": "PROTOTIPADO:",
+                "description": "Projetamos modelos funcionais para validar a solução antes do desenvolvimento."
+            },
+            {
+                "id": "3",
+                "title": "DESENVOLVIMENTO ITERATIVO:",
+                "description": "Criamos soluções em ciclos curtos para garantir a qualidade e a adaptabilidade."
+            },
+            {
+                "id": "4",
+                "title": "TESTE E LANÇAMENTO:",
+                "description": "Validamos a funcionalidade e o desempenho antes da implementação."
+            },
+            {
+                "id": "5",
+                "title": "SUPORTE PÓS-IMPLEMENTAÇÃO:",
+                "description": "Monitoramento contínuo para ajustes e escalabilidade."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Estudo de caso 1: Sistema de gerenciamento automatizado para uma empresa de logística, reduzindo os tempos operacionais em 40%."
+            },
+            {
+                "id": "2",
+                "description": "Estudo de caso 2: Desenvolvimento de um aplicativo de controle de estoque em tempo real, melhorando a tomada de decisões."
+            }
+        ]
+    },
+    "Customer Testimonials": "Testimonios de Clientes",
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Satisfação do cliente",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "Graças à SINAG, otimizamos nosso processo e melhoramos a eficiência de nossa produção."
+            },
+            {
+                "id": "2",
+                "title": "Satisfação do cliente",
+                "classification": "100%",
+                "date": "08/05/2021",
+                "description": "O software desenvolvido superou nossas expectativas e nos permitiu economizar custos."
+            },
+            {
+                "id": "3",
+                "title": "Satisfação do cliente",
+                "classification": "90%",
+                "date": "19/03/2021",
+                "description": "O software desenvolvido superou nossas expectativas e nos permitiu economizar custos."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "Podemos integrar suas soluções com as ferramentas que já usamos?",
+                "answer": "Sim, projetamos nossas soluções para integração com CRMs, ERPs e outras ferramentas existentes."
+            },
+            {
+                "question": "Que tipos de sistemas você pode desenvolver?",
+                "answer": "De sistemas de gerenciamento a software para análise de dados e automação de processos."
+            }
+        ]
+    },
+    "Featured Projects": "Projetos em destaque",
+    "ARE YOU READY TO TRANSFORM YOUR BUSINESS WITH CUSTOMIZED TECHNOLOGY SOLUTIONS?": "VOCÊ ESTÁ PRONTO PARA TRANSFORMAR SUA EMPRESA COM SOLUÇÕES TECNOLÓGICAS PERSONALIZADAS?",
+    "WORK WITH US!": "TRABALHE CONOSOSTROS!",
+    "REQUEST A FREE CONSULTATION": "SOLICITE UMA CONSULTA GRATUITA"
+}

@@ -1,0 +1,137 @@
+{
+    "WE BUILD": "CONSTRUIMOS",
+    "ONLINE STORES THAT ": "TIENDAS ONLINE QUE ",
+    "CONQUER THE MARKET": "CONQUISTAN EL MERCADO",
+    "Fast, scalable e-commerce platforms designed": "Plataformas e-commerce rápidas, escalables y diseñadas",
+    "to maximize your sales.": "para maximizar tus ventas.",
+    "Sell more with Online Stores that": "Vendé más con Tiendas Online que",
+    "MAKE THE DIFFERENCE": "MARCAN LA DIFERENCIA",
+    "At SINAG, we create digital shopping experiences that connect with your customers and transform your online store into a sales engine.": "En SINAG, creamos experiencias de compra digitales que conectan con tus clientes y transforman tu tienda online en un motor de ventas.",
+    "With leading technologies such as React, Node.js and Shopify, we offer customized, efficient solutions ready to grow with your business.": "Con tecnologías líderes como React, Node.js y Shopify, ofrecemos soluciones personalizadas, eficientes y preparadas para crecer con tu negocio.",
+    "READY TO REVOLUTIONIZE YOUR E-COMMERCE?": "¿LISTO PARA REVOLUCIONAR TU E-COMMERCE?",
+    "TALK TO US ABOUT HOW WE CAN HELP YOU FURTHER.": "HABLANOS DE CÓMO PODEMOS AYUDARTE MÁS.",
+    "REQUEST A FREE CONSULTATION": "SOLICITA UNA CONSULTA GRATUITA",
+    "WHY CHOOSE OUR E-COMMERCE SOLUTIONS?": "¿POR QUÉ ELEGIR NUESTRAS SOLUCIONES DE E-COMMERCE?",
+    "adv": {
+        "advantages": [
+            {
+                "title": "EXPERIENCIAS DE USUARIOS EXCEPCIONAL",
+                "description": "Diseñamos interfaces atractivas e intuitivas que mejoran la navegación y aumentan las conversiones."
+            },
+            {
+                "title": "GESTIÓN SIMPLIFICADA",
+                "description": "Herramientas avanzadas para administrar productos, pedidos y clientes sin complicaciones."
+            },
+            {
+                "title": "INTEGRACIÓN COMPLETA",
+                "description": "Conecta con pasarelas de pago, sistemas de envío y herramientas de marketing como email y redes sociales."
+            },
+            {
+                "title": "ESCALABILIDAD GARANTIZADA",
+                "description": "Nuestras soluciones están diseñadas para crecer junto con tu negocio."
+              }
+        ]
+    },
+    "OUR SERVICES": "OUR SERVICES",
+    "REQUEST MORE INFO": "REQUEST MORE INFO",
+    "srv": {
+        "services": [
+            {
+                "title": "DISEÑO DE TIENDAS ONLINE PERSONALIZADAS",
+                "description": "Creamos diseños únicos que reflejan la identidad de tu marca."
+            },
+            {
+                "title": "DESARROLLO CON TECNOLOGÍAS DE PUNTA",
+                "description": "Usamos React y Node.js para garantizar velocidad, escalabilidad y funcionalidad avanzada."
+            },
+            {
+                "title": "INTEGRACIÓN DE SHOPIFY Y WOOCOMMERCE",
+                "description": "Aprovechamos las plataformas líderes para desarrollar tu tienda con robustez y flexibilidad."
+            },
+            {
+                "title": "OPTIMIZACIÓN PARA VENTAS",
+                "description": "Implementamos estrategias de UX/UI, SEO y análisis de datos para aumentar tus conversiones."
+            }
+        ]
+    },
+    "Work Process": "Proceso de Trabajo",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "CONSULTORIA ÚNICA:",
+                "description": "Analizamos tus necesidades y definimos los objetivos de tu e-commerce."
+            },
+            {
+                "id": "2",
+                "title": "DISEÑO PERSONALIZADO:",
+                "description": "Creamos prototipos y wireframes que alinean tus ideas con las mejores prácticas."
+            },
+            {
+                "id": "3",
+                "title": "DESARROLLO ÁGIL:",
+                "description": "Implementamos las funcionalidades utilizando React, Node.js y plataformas como Shopify."
+            },
+            {
+                "id": "4",
+                "title": "PRUEBAS Y OPTIMIZACIÓN:",
+                "description": "Validamos cada aspecto del e-commerce para garantizar una experiencia impecable."
+            },
+            {
+                "id": "5",
+                "title": "DESPLIEGUE Y SOPORTE:",
+                "description": "Lanzamos tu tienda y ofrecemos soporte continuo para su éxito."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Caso de estudio 1: Transformamos una tienda local en una plataforma digital con más del 200% de aumento en ventas en su primer trimestre."
+            },
+            {
+                "id": "2",
+                "description": "Caso de estudio 2: Lanzamos un e-commerce para un negocio emergente, logrando más de 500 pedidos en su primer mes."
+            }
+        ]
+    },
+    "Customer Testimonials": "Testimonios de Clientes",
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Cliente Satisfecho",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "Gracias a SINAG, nuestra tienda online no solo se ve increíble, sino que también ha duplicado nuestras ventas."
+            },
+            {
+                "id": "2",
+                "title": "Cliente Satisfecho",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "El equipo de SINAG nos guió en cada paso y el resultado superó nuestras expectativas."
+            },
+            {
+                "id": "3",
+                "title": "Cliente Satisfecho",
+                "classification": "90%",
+                "date": "24/10/2021",
+                "description": "El equipo de SINAG nos guió en cada paso y el resultado superó nuestras expectativas."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "¿Cuánto tiempo toma desarrollar una tienda online?",
+                "answer": "Generalmente, el tiempo varía entre 4 y 8 semanas, dependiendo de los requerimientos específicos."
+            },
+            {
+                "question": "¿Es posible integrar sistemas de pago locales?",
+                "answer": "Sí, integramos plataformas de pago adaptadas a tu mercado."
+            }
+        ]
+    }
+}

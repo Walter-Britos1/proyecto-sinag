@@ -1,0 +1,133 @@
+{
+    "DIGITAL MARKETING THAT PROPELS": "MARKETING DIGITAL QUE IMPULSIONA",
+    "YOUR BRAND TO THE WORLD": "SUA MARCA PARA O MUNDO",
+    "Personalized strategies, multi-platform advertising": "Estratégias personalizadas, publicidade multiplataforma",
+    "and social media management to conquer global audiences.": "e gerenciamento de mídia social para atingir públicos globais.",
+    "MAXIMIZE YOUR ONLINE PRESENCE": "MAXIMIZE SUA PRESENÇA ON-LINE",
+    "with our services.": "com nossos serviços.",
+    "At SINAG, we revolutionize your digital presence with marketing campaigns designed to generate impact, increase sales and build a solid connection with your customers.": "Na SINAG, revolucionamos sua presença digital com campanhas de marketing criadas para gerar impacto, aumentar as vendas e construir uma forte conexão com seus clientes.",
+    "From Google advertising to worldwide network management, we are your strategic partners to succeed in the digital ecosystem.": "Desde a publicidade no Google até o gerenciamento de redes globais, somos seus parceiros estratégicos para obter sucesso no ecossistema digital.",
+    "GROW YOUR BUSINESS WITH DIGITAL MARKETING STRATEGIES THAT GENERATE REAL RESULTS.": "FAÇA SUA EMPRESA CRESCER COM ESTRATÉGIAS DE MARKETING DIGITAL QUE GERAM RESULTADOS REAIS.",
+    "START TODAY!": "COMECE HOJE!",
+    "REQUEST A FREE CONSULTATION": "SOLICITE UMA CONSULTA GRATUITA",
+    "adv": {
+        "advantages": [
+            {
+                "title": "ESTRATÉGIAS DE INVESTIMENTO EM FASES",
+                "description": "Elaboramos planos que maximizam o retorno, otimizando os orçamentos em estágios progressivos."
+            },
+            {
+                "title": "COBERTURA GLOBAL",
+                "description": "Levamos sua campanha a todos os cantos do mundo com soluções culturalmente adaptadas."
+            },
+            {
+                "title": "PUBLICIDADE MULTIPLATAFORMA",
+                "description": "Experiência comprovada em Google Ads, Facebook, Instagram, LinkedIn, TikTok e outros."
+            },
+            {
+                "title": "GERENCIAMENTO INTEGRADO DE MÍDIA SOCIAL",
+                "description": "Criação, planejamento e análise de conteúdo que se conecta com o seu público."
+            }
+        ]
+    },
+    "srv": {
+        "services": [
+            {
+                "title": "MECANISMO DE PESQUISA E PUBLICIDADE GRÁFICA",
+                "description": "Campanhas direcionadas para maximizar os cliques e as conversões do Google, Bing e redes de exibição."
+            },
+            {
+                "title": "ESTRATÉGIAS DE MÍDIA SOCIAL",
+                "description": "Gerenciamento de conteúdo, anúncios e estratégias orgânicas em todas as plataformas."
+            },
+            {
+                "title": "MARKETING POR E-MAIL PERSONALIZADO",
+                "description": "Mensagens direcionadas e automatizadas que geram engajamento e vendas."
+            },
+            {
+                "title": "SEO (OTIMIZAÇÃO DE MECANISMOS DE BUSCA)",
+                "description": "Melhore sua classificação orgânica para atrair tráfego qualificado para seu site."
+            },
+            {
+                "title": "CAMPANHAS INTERNACIONAIS",
+                "description": "Adaptação de conteúdo e estratégias para públicos globais, incluindo vários idiomas."
+            }
+        ]
+    },
+    "Work Process": "Processo de trabalho",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "ANÁLISE E PLANEJAMENTO:",
+                "description": "Estudo aprofundado de seu negócio, público-alvo e concorrência."
+            },
+            {
+                "id": "2",
+                "title": "ESTRATÉGIAS PERSONALIZADAS:",
+                "description": "Elaboração de um plano exclusivo, adaptado aos seus objetivos."
+            },
+            {
+                "id": "3",
+                "title": "EEXECUÇÃO E OTIMIZAÇÃO:",
+                "description": "Lançamento de campanhas com ajustes contínuos para maximizar os resultados."
+            },
+            {
+                "id": "4",
+                "title": "RELATÓRIOS E MONITORAMENTO:",
+                "description": "Relatórios detalhados para medir o ROI e o impacto da marca."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Estudo de caso 1: aumento de 200% nas vendas on-line de uma marca de moda com campanhas no Google e no Instagram."
+            },
+            {
+                "id": "2",
+                "description": "Estudo de caso 2: Estratégias de marketing por e-mail que geram 40% mais clientes recorrentes para um varejista de tecnologia."
+            }
+        ]
+    },
+    "Customer Testimonials": "Depoimentos de clientes",
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Satisfação do cliente",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "Trabalhar com a SINAG mudou completamente a forma como nos conectamos com os clientes. Agora somos uma marca global."
+            },
+            {
+                "id": "2",
+                "title": "Satisfação do cliente",
+                "classification": "100%",
+                "date": "08/05/2021",
+                "description": "A solução personalizada desenvolvida pela SINAG melhorou significativamente nossa produtividade."
+            },
+            {
+                "id": "3",
+                "title": "Satisfação do cliente",
+                "classification": "90%",
+                "date": "19/03/2021",
+                "description": "A solução personalizada desenvolvida pela SINAG melhorou significativamente nossa produtividade."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "Em quais plataformas você pode veicular campanhas publicitárias?",
+                "answer": "Trabalhamos no Google, Facebook, Instagram, LinkedIn, TikTok e outros, de acordo com suas necessidades."
+            },
+            {
+                "question": "Eles conseguem lidar com campanhas internacionais?",
+                "answer": "Sim, temos experiência em campanhas globais e conteúdo multilíngue."
+            }
+        ]
+    },
+    "WHY CHOOSE OUR DIGITAL MARKETING?": "POR QUE ESCOLHER NOSSO MARKETING DIGITAL?"
+}

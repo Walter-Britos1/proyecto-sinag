@@ -1,0 +1,137 @@
+{
+    "WE BUILD": "WE BUILD",
+    "ONLINE STORES THAT ": "ONLINE STORES THAT ",
+    "CONQUER THE MARKET": "CONQUER THE MARKET",
+    "Fast, scalable e-commerce platforms designed": "Fast, scalable e-commerce platforms designed",
+    "to maximize your sales.": "to maximize your sales.",
+    "Sell more with Online Stores that": "Sell more with Online Stores that",
+    "MAKE THE DIFFERENCE": "MAKE THE DIFFERENCE",
+    "At SINAG, we create digital shopping experiences that connect with your customers and transform your online store into a sales engine.": "At SINAG, we create digital shopping experiences that connect with your customers and transform your online store into a sales engine.",
+    "With leading technologies such as React, Node.js and Shopify, we offer customized, efficient solutions ready to grow with your business.": "With leading technologies such as React, Node.js and Shopify, we offer customized, efficient solutions ready to grow with your business.",
+    "READY TO REVOLUTIONIZE YOUR E-COMMERCE?": "READY TO REVOLUTIONIZE YOUR E-COMMERCE?",
+    "TALK TO US ABOUT HOW WE CAN HELP YOU FURTHER.": "TALK TO US ABOUT HOW WE CAN HELP YOU FURTHER.",
+    "REQUEST A FREE CONSULTATION": "REQUEST A FREE CONSULTATION",
+    "WHY CHOOSE OUR E-COMMERCE SOLUTIONS?": "WHY CHOOSE OUR E-COMMERCE SOLUTIONS?",
+    "adv": {
+        "advantages": [
+            {
+                "title": "EXCEPTIONAL USER EXPERIENCES",
+                "description": "We design attractive and intuitive interfaces that improve navigation and increase conversions."
+            },
+            {
+                "title": "SIMPLIFIED MANAGEMENT",
+                "description": "Advanced tools to manage products, orders and customers without complications."
+            },
+            {
+                "title": "FULL INTEGRATION",
+                "description": "Connect with payment gateways, shipping systems and marketing tools such as email and social networks."
+            },
+            {
+                "title": "GUARANTEED SCALABILITY",
+                "description": "Our solutions are designed to grow with your business."
+              }
+        ]
+    },
+    "OUR SERVICES": "OUR SERVICES",
+    "REQUEST MORE INFO": "REQUEST MORE INFO",
+    "srv": {
+        "services": [
+            {
+                "title": "CUSTOM ONLINE STORE DESIGN",
+                "description": "We create unique designs that reflect your brand identity."
+            },
+            {
+                "title": "DEVELOPMENT WITH STATE-OF-THE-ART TECHNOLOGIES",
+                "description": "We use React and Node.js to guarantee speed, scalability and advanced functionality."
+            },
+            {
+                "title": "SHOPIFY AND WOOCOMMERCE INTEGRATION",
+                "description": "We leverage leading platforms to develop your store with robustness and flexibility."
+            },
+            {
+                "title": "OPTIMIZATION FOR SALES",
+                "description": "We implement UX/UI, SEO and data analysis strategies to increase your conversions."
+            }
+        ]
+    },
+    "Work Process": "Work Process",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "UNIQUE CONSULTING:",
+                "description": "We analyze your needs and define the objectives of your e-commerce."
+            },
+            {
+                "id": "2",
+                "title": "CUSTOMIZED DESIGN:",
+                "description": "We create prototypes and wireframes that align your ideas with best practices."
+            },
+            {
+                "id": "3",
+                "title": "AGILE DEVELOPMENT:",
+                "description": "We implement the functionalities using React, Node.js and platforms such as Shopify."
+            },
+            {
+                "id": "4",
+                "title": "TESTING AND OPTIMIZATION:",
+                "description": "We validate every aspect of e-commerce to ensure a flawless experience."
+            },
+            {
+                "id": "5",
+                "title": "DEPLOYMENT AND SUPPORT:",
+                "description": "We launch your store and provide ongoing support for its success."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Case study 1: Transformed a local-front store into a digital platform with more than 200% increase in sales in its first quarter."
+            },
+            {
+                "id": "2",
+                "description": "Case study 2: We launched an e-commerce for a start-up business, achieving more than 500 orders in its first month."
+            }
+        ]
+    },
+    "Customer Testimonials": "Customer Testimonials",
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "Thanks to SINAG, our online store not only looks amazing, but it has also doubled our sales."
+            },
+            {
+                "id": "2",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "The SINAG team guided us every step of the way and the result exceeded our expectations."
+            },
+            {
+                "id": "3",
+                "title": "Satisfied Customer",
+                "classification": "90%",
+                "date": "24/10/2021",
+                "description": "The SINAG team guided us every step of the way and the result exceeded our expectations."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "How long does it take to develop an online store?",
+                "answer": "Generally, the time varies between 4 and 8 weeks, depending on specific requirements."
+            },
+            {
+                "question": "Is it possible to integrate local payment systems?",
+                "answer": "Yes, we integrate payment platforms adapted to your market."
+            }
+        ]
+    }
+}

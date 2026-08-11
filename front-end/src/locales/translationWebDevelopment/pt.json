@@ -1,0 +1,126 @@
+{
+    "HIGH PERFORMANCE": "ALTO DESEMPENHO",
+    "WEB DEVELOPMENT": "DESENVOLVIMENTO WEB DE",
+    "WITH REACT, NODE.JS AND VITE": "COM REACT, NODE.JS E VITE",
+    "We create fast, scalable and customized web solutions to": "Criamos soluções da Web rápidas, dimensionáveis e personalizadas para",
+    "boost your online business.": " impulsionar seu negócio on-line.",
+    "We transform ideas into Web Applications": "Transformando ideias em aplicativos da Web de",
+    "HIGH IMPACT": "ALTO IMPACTO",
+    "At SINAG, we develop digital solutions designed to drive the success of your business. With our expertise in cutting-edge technologies such as React, Node.js and Vite, we create web applications that are fast, secure and perfectly fast, secure and perfectly tailored to your needs.": "Na SINAG, desenvolvemos soluções digitais projetadas para impulsionar o sucesso de seus negócios. Com nossa experiência em tecnologias de ponta, como React, Node.js e Vite, criamos aplicativos da Web que são rápidos, seguros e perfeitamente adaptados às suas necessidades.",
+    "From dynamic interfaces that captivate your users, to robust backends that ensure flawless performance, we specialize in turning your goals into digital realities.": "De interfaces dinâmicas que cativam seus usuários a back-ends robustos que garantem um desempenho impecável, somos especializados em transformar suas metas em realidades digitais.",
+    "Our customized approach ensures that each project is unique, efficient and scalable, offering you tools that make a difference.": "Nossa abordagem personalizada garante que cada projeto seja único, eficiente e escalável, oferecendo a você ferramentas que fazem a diferença.",
+    "WHY CHOOSE OUR WEB DEVELOPMENT SOLUTIONS?": "POR QUE ESCOLHER NOSSAS SOLUÇÕES DE DESENVOLVIMENTO WEB?",
+    "READY TO TAKE YOUR ONLINE PRESENCE TO THE NEXT LEVEL?": "PRONTO PARA LEVAR SUA PRESENÇA ON-LINE PARA O PRÓXIMO NÍVEL?",
+    "CONTACT US TODAY FOR A FREE CONSULTATION.": "ENTRE EM CONTATO CONOSCO HOJE PARA UMA CONSULTA GRATUITA.",
+    "REQUEST A FREE CONSULTATION": "SOLICITE UMA CONSULTA GRATUITA",
+    "adv": {
+        "advantages": [
+            {
+                "title": "VELOCIDADE E DESEMPENHO",
+                "description": "O uso do Vite e do React permite tempos de carregamento mais rápidos e uma melhor experiência do usuário."
+            },
+            {
+                "title": "ESCALABILIDADE",
+                "description": "O Node.JS permite a criação de aplicativos que podem crescer de acordo com as necessidades da empresa."
+            },
+            {
+                "title": "DESENVOLVIMENTO SOB MEDIDA",
+                "description": "Criamos soluções personalizadas que são adaptadas exatamente às necessidades do cliente."
+            }
+        ]
+    },
+    "OUR SERVICES": "NOSSOS SERVIÇOS",
+    "REQUEST MORE INFO": "SOLICITAR MAIS INFORMAÇÕES",
+    "srv": {
+        "services": [
+            {
+                "title": "DESENVOLVIMENTO DE APLICATIVOS DA WEB COM REACT"
+            },
+            {
+                "title": "BACKENDS ROBUSTOS COM NODE.JS"
+            },
+            {
+                "title": "OTIMIZAÇÃO E AGRUPAMENTO COM O VITE"
+            }
+        ]
+    },
+    "Work Process": "Processo de trabalho",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "ANÁLISE DE REQUISITOS:",
+                "description": "Entender as necessidades do cliente."
+            },
+            {
+                "id": "2",
+                "title": "PROJETO DE SOLUÇÃO:",
+                "description": "Planejar a arquitetura e o design do aplicativo."
+            },
+            {
+                "id": "3",
+                "title": "DESENVOLVIMENTO:",
+                "description": "Implementação da solução com as tecnologias mencionadas anteriormente."
+            },
+            {
+                "id": "4",
+                "title": "TESTES E QUALIDADE:",
+                "description": "Garantir que o aplicativo funcione corretamente e atenda aos padrões de qualidade."
+            },
+            {
+                "id": "5",
+                "title": "IMPLANTAÇÃO E SUPORTE:",
+                "description": "Lançamento do aplicativo e suporte pós-lançamento."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Estudo de caso 1: Breve descrição de um projeto bem-sucedido, destacando os desafios e as soluções implementadas."
+            },
+            {
+                "id": "2",
+                "description": "Estudo de caso 2: outro exemplo de um projeto relevante."
+            }
+        ]
+    },
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Satisfação do cliente",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "Graças à equipe da SINAG, nossa plataforma on-line está mais rápida e eficiente do que nunca."
+            },
+            {
+                "id": "2",
+                "title": "Satisfação do cliente",
+                "classification": "100%",
+                "date": "19/10/2024",
+                "description": "A solução personalizada desenvolvida pela SINAG melhorou significativamente nossa produtividade."
+            },
+            {
+                "id": "3",
+                "title": "Satisfação do cliente",
+                "classification": "90%",
+                "date": "08/05/2024",
+                "description": "A solução personalizada desenvolvida pela SINAG melhorou significativamente nossa produtividade."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "¿Quanto tempo leva para desenvolver um aplicativo da Web com essas tecnologias?",
+                "answer": "O tempo varia de acordo com a complexidade do projeto, mas geralmente varia de 8 a 16 semanas."
+            },
+            {
+                "question": "Vocês oferecem suporte pós-lançamento?",
+                "answer": "Sim, fornecemos suporte contínuo para garantir o funcionamento correto do aplicativo."
+            }
+        ]
+    }
+}

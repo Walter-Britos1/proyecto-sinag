@@ -1,0 +1,143 @@
+{
+    "WE BRING YOUR IDEAS TO YOUR": "LLEVAMOS TUS IDEAS AL ",
+    "YOUR CUSTOMERS' POCKETS": "BOLSILLO DE TUS CLIENTES",
+    "We develop native and cross-platform applications for iPhone,": "Desarrollamos aplicaciones nativas y multiplataforma para iPhone, ",
+    "Android and more, with a focus on innovation and performance.": "Android y más, con un enfoque en innovación y rendimiento.",
+    "We develop applications that": "Desarrollamos aplicaciones que",
+    "BOOST YOUR BUSINESS": "IMPULSAN TU NEGOCIO",
+    "At SINAG, we transform your ideas into high-impact mobile applications that connect with your users wherever they are.": "En SINAG, transformamos tus ideas en aplicaciones móviles de alto impacto que conectan con tus usuarios donde sea que estén.",
+    "We specialize in developing native applications for iOS and Android, as well as cross-platform solutions that combine efficiency, attractive design and cutting-edge technology.": "Nos especializamos en el desarrollo de aplicaciones nativas para iOS y Android, así como soluciones multiplataforma que combinan eficiencia, diseño atractivo y tecnología de punta.",
+    "READY TO DEVELOP AN APP THAT MAKES A DIFFERENCE?": "¿LISTO PARA DESARROLLAR UNA APP QUE MARQUE LA DIFERENCIA?",
+    "WITH SINAG, YOUR IDEAS COME TO LIFE": "CON SINAG, TUS IDEAS COBRAN VIDA",
+    "REQUEST A FREE CONSULTATION": "SOLICITA UNA CONSULTA GRATUITA",
+    "WHY CHOOSE OUR APLICATIONS?": "¿POR QUÉ ELIGIR NUESTRAS APLICACIONES?",
+    "adv": {
+        "advantages": [
+            {
+                "title": "DESARROLLO PERSONALIZADO:",
+                "description": "Creamos soluciones únicas adaptadas a las necesidades específicas de tu negocio y tus usuarios."
+            },
+            {
+                "title": "RENDIMIENTO NATIVO:",
+                "description": "Aplicaciones rápidas y fluidas optimizadas para cada plataforma."
+            },
+            {
+                "title": "DISEÑO CENTRADO EN EL USUARIO:",
+                "description": "Interfaces intuitivas que mejoran la experiencia de uso."
+            },
+            {
+                "title": "TECNOLOGÍAS DE VANGUARDIA:",
+                "description": "Usamos lenguajes y frameworks modernos como React Native, Swift, Kotlin y más."
+            },
+            {
+                "title": "SOPORTE CONTINUO:",
+                "description": "Mantenimiento y actualizaciones para garantizar el éxito a largo plazo."
+            }
+        ]
+    },
+    "OUR SERVICES": "OUR SERVICES",
+    "REQUEST MORE INFO": "REQUEST MORE INFO",
+    "srv": {
+        "services": [
+            {
+                "title": "DESARROLLO DE APLICACIONES NATIVAS",
+                "description": "Creamos aplicaciones exclusivas para iOS (Swift) y Android (Kotlin), maximizando el rendimiento en cada plataforma."
+            },
+            {
+                "title": "APLICACIONES MULTIPLATFORMA",
+                "description": "Con React Native y Flutter, desarrollamos una solución única que funciona perfectamente en múltiples sistemas operativos."
+            },
+            {
+                "title": "DISEÑO DE UX/UI PERSONALIZADO",
+                "description": "Diseñamos interfaces atractivas y funcionales que priorizan la experiencia del usuario."
+            },
+            {
+                "title": "INTEGRACIONES AVANZADAS",
+                "description": "Conexiones con APIs, base de datos, pagos móviles y más."
+            },
+            {
+                "title": "PRUEBAS Y OPTIMIZACIÓN",
+                "description": "Garantizamos aplicaciones libres de errores y con excelente rendimiento."
+            }
+        ]
+    },
+    "Work Process": "Work Process",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "ANÁLISIS DE NECESIDADES:",
+                "description": "Entendemos tus objetivos y la audiencia de tu aplicación."
+            },
+            {
+                "id": "2",
+                "title": "DISEÑO INICIAL:",
+                "description": "Creamos wireframes y prototipos para validar la experiencia de usuario."
+            },
+            {
+                "id": "3",
+                "title": "DESARROLLO:",
+                "description": "Implementamos funciones y diseño utilizando Kotlin, Swift y React Native."
+            },
+            {
+                "id": "4",
+                "title": "PRUEBAS EXHAUSTIVAS:",
+                "description": "Aseguramos funcionalidad, velocidad y compatibilidad en diferentes dispositivos."
+            },
+            {
+                "id": "5",
+                "title": "PUBLICACIÓN Y SOPORTE:",
+                "description": "Lanzamos tu app en App Store y Google Play y ofrecemos soporte continuo."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Caso de estudio 1: Desarrollamos una app de reservas de servicios que alcanzó 50,000 descargas en su primer mes."
+            },
+            {
+                "id": "2",
+                "description": "aso de estudio 2: Creamos una app de e-commerce para una marca local, logrando un aumento del 300% en ventas móviles."
+            }
+        ]
+    },
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Cliente satisfecho",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "SINAG llevo nuestra idea a la realidad con una app que nuestros clientes adoran."
+            },
+            {
+                "id": "2",
+                "title": "Cliente satisfecho",
+                "classification": "100%",
+                "date": "08/05/2024",
+                "description": "El equipo de SINAG no solo entendió nuestas necesidades, sino que superó nuestas expectativas."
+            },
+            {
+                "id": "3",
+                "title": "Cliente satisfecho",
+                "classification": "90%",
+                "date": "19/10/2024",
+                "description": "El equipo de SINAG no solo entendió nuestas necesidades, sino que superó nuestas expectativas."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "¿Pueden desarrollar una app para iOS y Android al mismo tiempo?",
+                "answer": "Sí, con tecnologías como React Native y Flutter, desarrollamos una única solución que funciona en ambas plataformas."
+            },
+            {
+                "question": "¿Cuánto tiempo toma desarrollar una aplicación móvil?",
+                "answer": "El tiempo varía según la complejidad, pero generalmente oscila entre 8 y 16 semanas."
+            }
+        ]
+    }
+}

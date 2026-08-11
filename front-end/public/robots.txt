@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://sinag.online/sitemap.xml

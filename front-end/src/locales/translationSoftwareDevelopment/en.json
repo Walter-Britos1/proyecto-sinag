@@ -1,0 +1,142 @@
+{
+    "SMART SOLUTIONS TO ": "SMART SOLUTIONS TO ",
+    "BOOST YOUR BUSINESS": "BOOST YOUR BUSINESS",
+    "We develop custom software, systems and apps": "We develop custom software, systems and apps, ",
+    "that optimize processes, increase efficiency and accelerate the": "that optimize processes, increase efficiency and accelerate the",
+    "growth of your company.": "growth of your company.",
+    "WE PROVIDE CUSTOM SOLUTIONS": "WE PROVIDE CUSTOM SOLUTIONS",
+    "for your projects.": "for your projects.",
+    "At SINAG, we design and develop customized technological solutions that adapt to the unique needs of your business.": "At SINAG, we design and develop customized technological solutions that adapt to the unique needs of your business.",
+    "From operations management software to integrated systems and innovative apps, we're here to help you achieve your goals.": "From operations management software to integrated systems and innovative apps, we're here to help you achieve your goals.",
+    "WHY CHOOSE OUR SOLUTIONS?": "WHY CHOOSE OUR SOLUTIONS?",
+    "adv": {
+        "advantages": [
+            {
+                "title": "100% CUSTOMIZED",
+                "description": "Each software and system is specifically designed to solve your business challenges."
+            },
+            {
+                "title": "MODERN TECHNOLOGY",
+                "description": "We use languages and frameworks such as React, Node.JS, MongoDB, Angular and more."
+            },
+            {
+                "title": "COMPLEX INTEGRATIONS",
+                "description": "We connect APIs, CRMs, databases and ERPs for a seamless experience."
+            },
+            {
+                "title": "CONTINUOUS SUPPORT",
+                "description": "Maintenance, upgrades and optimization to ensure maximum performance."
+            }
+        ]
+    },
+    "OUR SERVICES": "OUR SERVICES",
+    "REQUEST MORE INFO": "REQUEST MORE INFO",
+    "srv": {
+        "services": [
+            {
+                "title": "ENTERPRISE SOFTWARE DEVELOPMENT",
+                "description": "Solutions for operations management, finance, logistics and more."
+            },
+            {
+                "title": "PROCESS OPTIMIZATION APP",
+                "description": "We automate tasks and improve productivity with digital tools."
+            },
+            {
+                "title": "CUSTOMIZED MANAGEMENT SYSTEMS",
+                "description": "From customized CRMs to inventory control systems."
+            },
+            {
+                "title": "APIS DEVELOPMENT AND INTEGRATIONS",
+                "description": "We connect tools and systems to improve connectivity."
+            },
+            {
+                "title": "TECHNOLOGICAL CONSULTANCY",
+                "description": "We identify opportunities for improvement and design technological strategies."
+            }
+        ]
+    },
+    "Work Process": "Work Process",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "IDENTIFICATION OF NEEDS:",
+                "description": "In-depth analysis of your processes and objectives."
+            },
+            {
+                "id": "2",
+                "title": "PROTOTYPED:",
+                "description": "We design functional mockups to validate the solution before development."
+            },
+            {
+                "id": "3",
+                "title": "ITERATIVE DEVELOPMENT:",
+                "description": "We create solutions in short cycles to guarantee quality and adaptability."
+            },
+            {
+                "id": "4",
+                "title": "TESTING AND LAUNCHING:",
+                "description": "We validate functionality and performance before implementation."
+            },
+            {
+                "id": "5",
+                "title": "POST-IMPLEMENTATION SUPPORT:",
+                "description": "Continuous support for adjustments and scalability."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Case study 1: Automated management system for a logistics company reducing operating times by 40%."
+            },
+            {
+                "id": "2",
+                "description": "Case study 2: Development of a real-time inventory control app, improving decision making."
+            }
+        ]
+    },
+    "Customer Testimonials": "Customer Testimonials",
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "Thanks to SINAG, we optimize our process and improve our production efficiencies."
+            },
+            {
+                "id": "2",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "08/05/2021",
+                "description": "The software developed exceeded our expectations and allowed us to save costs."
+            },
+            {
+                "id": "3",
+                "title": "Satisfied Customer",
+                "classification": "90%",
+                "date": "19/03/2021",
+                "description": "The software developed exceeded our expectations and allowed us to save costs."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "Can we integrate your solutions with tools we already use?",
+                "answer": "Yes, we design our solutions to integrate with CRMs, ERPs, and other existing tools."
+            },
+            {
+                "question": "What types of systems can you develop?",
+                "answer": "From management systems to software for data analysis and process automation."
+            }
+        ]
+    },
+    "Featured Projects": "Featured Projects",
+    "ARE YOU READY TO TRANSFORM YOUR BUSINESS WITH CUSTOMIZED TECHNOLOGY SOLUTIONS?": "ARE YOU READY TO TRANSFORM YOUR BUSINESS WITH CUSTOMIZED TECHNOLOGY SOLUTIONS?",
+    "WORK WITH US!": "WORK WITH US!",
+    "REQUEST A FREE CONSULTATION": "REQUEST A FREE CONSULTATION"
+}

@@ -1,0 +1,42 @@
+{
+    "READY TO TAKE": "¿LISTO PARA LLEVAR",
+    "YOUR BUSINESS": "TU NEGOCIO",
+    "TO": "AL",
+    "THE NEXT LEVEL": "SIGUIENTE NIVEL?",
+    "Contact us today and find out how we can help you": "Contactanos hoy y descubrí cómo podemos ayudarte a",
+    "transform your ideas into results": "transformar tus ideas en resultados.",
+    "WE ARE HERE TO LISTEN TO YOU": "ESTAMOS AQUÍ PARA ESCUCHARTE.",
+    "You can communicate with us through the following channels": "Podés comunicarte con nosotros a través de los siguientes canales:",
+    "TELEPHONE": "TELÉFONO",
+    "Call Now": "Llamar Ahora",
+    "E-MAIL": "CORREO ELECTRÓNICO",
+    "Send an Email": "Enviar un Correo",
+    "LOCATION": "UBICACIÓN",
+    "View location on Google Maps": "Ver ubicación en Google Maps",
+    "HOURS OF OPERATION": "HORARIO DE ATENCIÓN:",
+    "MONDAY TO FRIDAY, 9:00 TO 18:00 HS": "LUNES A VIERNES, 9:00 A 18:00 HS.",
+    "Write to us at": "Escribinos",
+    "Follow us on Our Networks": "Seguinos en nuestras redes",
+    "Stay updated on our latest news, projects and": "Mantenete actualizado sobre nuestras últimas novedades, proyectos y ",
+    "tips for growing in the digital world": "consejos para crecer en el mundo digital.",
+    "READY TO GET STARTED?": "¿LISTO PARA EMPEZAR?",
+    "LET'S TAKE THE FIRST": "DÉMOS EL PRIMER",
+    "STEP TOGETHER!": "PASO JUNTOS!",
+    "CONTACT US NOW": "CONTACTANOS AHORA",
+    "faq": {
+        "questions": [
+            {
+                "question": "¿En cuánto tiempo responden las consultas?",
+                "answer": "Respondemos dentro de las primeras 24 horas hábiles."
+            },
+            {
+                "question": "¿Puedo solicitar una reunión presencial?",
+                "answer": "Sí, coordinamos citas en nuestra oficina en Bragado o reuniones virtuales."
+            },
+            {
+                "question": "¿Ofrecen soporte técnico después de contratar sus servicios?",
+                "answer": "Claro, contamos con un equipo dedicado al soporte técnico."
+            }
+        ]
+    }
+}

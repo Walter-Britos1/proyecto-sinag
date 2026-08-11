@@ -1,0 +1,59 @@
+.slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.slideTrack {
+  display: flex;
+  animation: scroll 6s linear infinite;
+  width: calc(9rem * 22);
+  -webkit-animation: scroll 6s linear infinite;
+}
+
+.slide {
+  width: 5rem;
+  flex-shrink: 0;
+  margin-right: 4rem; 
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  transition: transform 0.3s ease;
+}
+
+.slide img {
+  margin-bottom: 0.5rem;
+  width: 70%;
+  display: block;
+  cursor: pointer;
+}
+
+.slide:hover {
+  transform: scale(1.2);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-9rem * 11)); /* Desplazamiento de la mitad del ancho total */
+  }
+}
+
+.logoName {
+  position: absolute;
+  left: 35%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.slide:hover .logoName {
+  opacity: 1;
+}

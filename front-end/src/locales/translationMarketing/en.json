@@ -1,0 +1,135 @@
+{
+    "DIGITAL MARKETING THAT PROPELS": "DIGITAL MARKETING THAT PROPELS",
+    "YOUR BRAND TO THE WORLD": "YOUR BRAND TO THE WORLD",
+    "Personalized strategies, multi-platform advertising": "Personalized strategies, multi-platform advertising",
+    "and social media management to conquer global audiences.": "and social media management to conquer global audiences.",
+    "MAXIMIZE YOUR ONLINE PRESENCE": "MAXIMIZE YOUR ONLINE PRESENCE",
+    "with our services.": "with our services.",
+    "At SINAG, we revolutionize your digital presence with marketing campaigns designed to generate impact, increase sales and build a solid connection with your customers.": "At SINAG, we revolutionize your digital presence with marketing campaigns designed to generate impact, increase sales and build a solid connection with your customers.",
+    "From Google advertising to worldwide network management, we are your strategic partners to succeed in the digital ecosystem.": "From Google advertising to worldwide network management, we are your strategic partners to succeed in the digital ecosystem.",
+    "GROW YOUR BUSINESS WITH DIGITAL MARKETING STRATEGIES THAT GENERATE REAL RESULTS.": "GROW YOUR BUSINESS WITH DIGITAL MARKETING STRATEGIES THAT GENERATE REAL RESULTS.",
+    "START TODAY!": "START TODAY!",
+    "REQUEST A FREE CONSULTATION": "REQUEST A FREE CONSULTATION",
+    "adv": {
+        "advantages": [
+            {
+                "title": "STAGGERED INVESTMENT STRATEGIES",
+                "description": "We design plans that maximize return, optimizing budgets in progressive stages."
+            },
+            {
+                "title": "GLOBAL COVERAGE",
+                "description": "We take your campaign to every corner of the world with culturally adapted solutions."
+            },
+            {
+                "title": "MULTIPLATFORM ADVERTISING.",
+                "description": "Proven experience in Google Ads, Facebook, Instagram, LinkedIn, TikTok and more."
+            },
+            {
+                "title": "INTEGRATED MANAGEMENT OF SOCIAL NETWORKS",
+                "description": "Creation, planning and analysis of content that connects with your audience."
+            }
+        ]
+    },
+    "OUR SERVICES": "OUR SERVICES",
+    "REQUEST MORE INFO": "REQUEST MORE INFO",
+    "srv": {
+        "services": [
+            {
+                "title": "SEARCH ENGINE AND DISPLAY ADVERTISING",
+                "description": "Targeted campaigns to maximize clicks and conversions from Google, Bing and display networks."
+            },
+            {
+                "title": "SOCIAL MEDIA STRATEGIES",
+                "description": "Content management, ads and organic strategies on all platforms."
+            },
+            {
+                "title": "PERSONALIZED EMAIL MARKETING",
+                "description": "Targeted and automated messages that generate engagement and sales."
+            },
+            {
+                "title": "SEO (SEARCH ENGINE OPTIMIZATION)",
+                "description": "Improve your organic ranking to attract qualified traffic to your website."
+            },
+            {
+                "title": "INTERNATIONAL CAMPAIGNS",
+                "description": "Adaptation of content and strategies for global audiences, including multiple languages."
+            }
+        ]
+    },
+    "Work Process": "Work Process",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "ANALYSIS AND PLANNING:",
+                "description": "In-depth study of your business, target audience and competition."
+            },
+            {
+                "id": "2",
+                "title": "CUSTOMIZED STRATEGIES:",
+                "description": "Design of a unique plan adapted to your objectives."
+            },
+            {
+                "id": "3",
+                "title": "EXECUTION AND OPTIMIZATION:",
+                "description": "Campaign launches with continuous adjustments to maximize results."
+            },
+            {
+                "id": "4",
+                "title": "REPORTING AND FOLLOW-UP:",
+                "description": "Detailed reports to measure ROI and brand impact."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Case study 1: 200% increase in online sales for a fashion brand with Google and Instagram campaigns."
+            },
+            {
+                "id": "2",
+                "description": "Case Study 2: Email Marketing strategies that generate 40% more repeat customers for a technology store."
+            }
+        ]
+    },
+    "Customer Testimonials": "Customer Testimonials",
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "Working with SINAG completely changed the way we connect with customers. We are now a global brand."
+            },
+            {
+                "id": "2",
+                "title": "Satisfied Customer",
+                "classification": "100%",
+                "date": "08/05/2021",
+                "description": "The customized solution developed by SINAG has significantly improved our productivity."
+            },
+            {
+                "id": "3",
+                "title": "Satisfied Customer",
+                "classification": "90%",
+                "date": "19/03/2021",
+                "description": "The customized solution developed by SINAG has significantly improved our productivity."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "On which platforms can you run advertising campaigns?",
+                "answer": "We work on Google, Facebook, Instagram, LinkedIn, TikTok and others according to your needs."
+            },
+            {
+                "question": "Can you handle international campaigns?",
+                "answer": "Yes, we have experience in global campaigns and multilingual content."
+            }
+        ]
+    },
+    "WHY CHOOSE OUR DIGITAL MARKETING?": "WHY CHOOSE OUR DIGITAL MARKETING?"
+}

@@ -1,0 +1,137 @@
+{
+    "WE BUILD": "CONSTRUIMOS",
+    "ONLINE STORES THAT ": "LOJAS ON-LINE QUE ",
+    "CONQUER THE MARKET": "CONQUISTAM O MERCADO",
+    "Fast, scalable e-commerce platforms designed": "Plataformas de comércio eletrônico rápidas e dimensionáveis, projetadas",
+    "to maximize your sales.": "para maximizar suas vendas.",
+    "Sell more with Online Stores that": "Venda mais com lojas on-line que",
+    "MAKE THE DIFFERENCE": " FAZEM A DIFERENÇA",
+    "At SINAG, we create digital shopping experiences that connect with your customers and transform your online store into a sales engine.": "Na SINAG, criamos experiências de compras digitais que se conectam com seus clientes e transformam sua loja on-line em um mecanismo de vendas.",
+    "With leading technologies such as React, Node.js and Shopify, we offer customized, efficient solutions ready to grow with your business.": "Com tecnologias líderes como React, Node.js e Shopify, oferecemos soluções personalizadas e eficientes que estão prontas para crescer com sua empresa.",
+    "READY TO REVOLUTIONIZE YOUR E-COMMERCE?": "PRONTO PARA REVOLUCIONAR SEU COMÉRCIO ELETRÔNICO?",
+    "TALK TO US ABOUT HOW WE CAN HELP YOU FURTHER.": "FALE CONOSCO SOBRE COMO PODEMOS AJUDÁ-LO AINDA MAIS.",
+    "REQUEST A FREE CONSULTATION": "SOLICITE UMA CONSULTA GRATUITA",
+    "WHY CHOOSE OUR E-COMMERCE SOLUTIONS?": "POR QUE ESCOLHER NOSSAS SOLUÇÕES DE COMÉRCIO ELETRÔNICO?",
+    "adv": {
+        "advantages": [
+            {
+                "title": "EXPERIÊNCIAS DE USUÁRIO EXCEPCIONAIS",
+                "description": "Projetamos interfaces atraentes e intuitivas que melhoram a navegação e aumentam as conversões."
+            },
+            {
+                "title": "GERENCIAMENTO SIMPLIFICADO",
+                "description": "Ferramentas avançadas para gerenciar produtos, pedidos e clientes com perfeição."
+            },
+            {
+                "title": "INTEGRAÇÃO TOTAL",
+                "description": "Ele se conecta a gateways de pagamento, sistemas de entrega e ferramentas de marketing, como e-mail e mídia social."
+            },
+            {
+                "title": "ESCALABILIDADE GARANTIDA",
+                "description": "Nossas soluções são projetadas para crescer com sua empresa."
+            }
+        ]
+    },
+    "OUR SERVICES": "OUR SERVICES",
+    "REQUEST MORE INFO": "REQUEST MORE INFO",
+    "srv": {
+        "services": [
+            {
+                "title": "DESIGN DE LOJAS ON-LINE PERSONALIZADAS",
+                "description": "Criamos designs exclusivos que refletem a identidade de sua marca."
+            },
+            {
+                "title": "DESENVOLVIMENTO COM TECNOLOGIAS DE PONTA",
+                "description": "Usamos React e Node.js para garantir velocidade, escalabilidade e funcionalidade avançada."
+            },
+            {
+                "title": "INTEGRAÇÃO COM SHOPIFY E WOOCOMMERCE",
+                "description": "Aproveitamos as principais plataformas para desenvolver sua loja com robustez e flexibilidade."
+            },
+            {
+                "title": "OTIMIZAÇÃO PARA VENDAS",
+                "description": "Implementamos estratégias de UX/UI, SEO e análise de dados para aumentar suas conversões."
+            }
+        ]
+    },
+    "Work Process": "Processo de trabalho",
+    "proc": {
+        "process": [
+            {
+                "id": "1",
+                "title": "CONSULTORIA EXCLUSIVA:",
+                "description": "Analisamos suas necessidades e definimos os objetivos do seu comércio eletrônico."
+            },
+            {
+                "id": "2",
+                "title": "DESIGN PERSONALIZADO:",
+                "description": "Criamos protótipos e wireframes que alinham suas ideias com as práticas recomendadas."
+            },
+            {
+                "id": "3",
+                "title": "DESENVOLVIMENTO ÁGIL:",
+                "description": "Implementamos as funcionalidades usando React, Node.js e plataformas como a Shopify."
+            },
+            {
+                "id": "4",
+                "title": "TESTES E OTIMIZAÇÃO:",
+                "description": "Validamos todos os aspectos do comércio eletrônico para garantir uma experiência sem falhas."
+            },
+            {
+                "id": "5",
+                "title": "IMPLANTAÇÃO E SUPORTE:",
+                "description": "Lançamos sua loja e oferecemos a você o suporte contínuo para que ela se desenvolva."
+            }
+        ]
+    },
+    "prj": {
+        "projects": [
+            {
+                "id": "1",
+                "description": "Estudo de caso 1: Transformamos uma loja local em uma plataforma digital com um aumento de mais de 200% nas vendas em seu primeiro trimestre."
+            },
+            {
+                "id": "2",
+                "description": "Estudo de caso 2: Lançamos uma empresa iniciante de comércio eletrônico, que obteve mais de 500 pedidos no primeiro mês."
+            }
+        ]
+    },
+    "Customer Testimonials": "Depoimentos de clientes",
+    "clt": {
+        "customer": [
+            {
+                "id": "1",
+                "title": "Satisfação do cliente",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "Graças à SINAG, nossa loja on-line não só tem um visual incrível, mas também dobrou nossas vendas."
+            },
+            {
+                "id": "2",
+                "title": "Satisfação do cliente",
+                "classification": "100%",
+                "date": "24/10/2021",
+                "description": "A equipe da SINAG nos orientou em todas as etapas e o resultado superou nossas expectativas."
+            },
+            {
+                "id": "3",
+                "title": "Satisfação do cliente",
+                "classification": "90%",
+                "date": "24/10/2021",
+                "description": "A equipe da SINAG nos orientou em todas as etapas e o resultado superou nossas expectativas."
+            }
+        ]
+    },
+    "faq": {
+        "questions": [
+            {
+                "question": "Quanto tempo leva para desenvolver uma loja on-line?",
+                "answer": "Em geral, o tempo varia de 4 a 8 semanas, dependendo dos requisitos específicos."
+            },
+            {
+                "question": "É possível integrar sistemas de pagamento locais?",
+                "answer": "Sim, integramos plataformas de pagamento adaptadas ao seu mercado."
+            }
+        ]
+    }
+}

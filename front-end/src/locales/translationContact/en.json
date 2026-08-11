@@ -1,0 +1,42 @@
+{
+    "READY TO TAKE": "READY TO TAKE",
+    "YOUR BUSINESS": "YOUR BUSINESS",
+    "TO": "TO",
+    "THE NEXT LEVEL": "THE NEXT LEVEL?",
+    "Contact us today and find out how we can help you": "Contact us today and find out how we can help you",
+    "transform your ideas into results": "transform your ideas into results.",
+    "WE ARE HERE TO LISTEN TO YOU": "WE ARE HERE TO LISTEN TO YOU.",
+    "You can communicate with us through the following channels": "You can communicate with us through the following channels:",
+    "TELEPHONE": "TELEPHONE",
+    "Call Now": "Call Now",
+    "E-MAIL": "E-MAIL",
+    "Send an Email": "Send an Email",
+    "LOCATION": "LOCATION",
+    "View location on Google Maps": "View location on Google Maps",
+    "HOURS OF OPERATION": "HOURS OF OPERATION:",
+    "MONDAY TO FRIDAY, 9:00 TO 18:00 HS": "MONDAY TO FRIDAY, 9:00 TO 18:00 HS.",
+    "Write to us at": "Write to us at",
+    "Follow us on Our Networks": "Follow us on Our Networks",
+    "Stay updated on our latest news, projects and": "Stay updated on our latest news, projects and ",
+    "tips for growing in the digital world": "tips for growing in the digital world.",
+    "READY TO GET STARTED?": "READY TO GET STARTED?",
+    "LET'S TAKE THE FIRST": "LET'S TAKE THE FIRST",
+    "STEP TOGETHER!": "STEP TOGETHER!",
+    "CONTACT US NOW": "CONTACT US NOW",
+    "faq": {
+        "questions": [
+            {
+                "question": "How long does it take to respond to inquiries?",
+                "answer": "We respond within the first 24 business hours."
+            },
+            {
+                "question": "Can I request an in-person meeting?",
+                "answer": "Yes, we coordinate appointments at our office in Bragado or virtual meetings."
+            },
+            {
+                "question": "Do you offer technical support after hiring your services?",
+                "answer": "Of course, we have a dedicated technical support team."
+            }
+        ]
+    }
+}

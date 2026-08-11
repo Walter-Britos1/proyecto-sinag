@@ -1,0 +1,42 @@
+{
+    "READY TO TAKE": "PRONTO PARA LEVAR",
+    "YOUR BUSINESS": "SEU NEGÓCIO",
+    "TO": "PARA",
+    "THE NEXT LEVEL": " O PRÓXIMO NÍVEL?",
+    "Contact us today and find out how we can help you": "Entre em contato conosco hoje mesmo e descubra como podemos ajudá-lo a",
+    "transform your ideas into results": "transformar suas ideias em resultados.",
+    "WE ARE HERE TO LISTEN TO YOU": "ESTAMOS AQUI PARA OUVI-LO.",
+    "You can communicate with us through the following channels": "Você pode entrar em contato conosco pelos seguintes canais:",
+    "TELEPHONE": "TELEFONE",
+    "Call Now": "Ligar Agora",
+    "E-MAIL": "E-MAIL",
+    "Send an Email": "Enviar um e-mail",
+    "LOCATION": "LOCALIZAÇÃO",
+    "View location on Google Maps": "Ver localização no Google Maps",
+    "HOURS OF OPERATION": "HORÁRIO DE ABERTURA:",
+    "MONDAY TO FRIDAY, 9:00 TO 18:00 HS": "DE SEGUNDA A SEXTA-FEIRA, DAS 9:00 ÀS 18:00 HORAS.",
+    "Write to us at": "Escreva para nós",
+    "Follow us on Our Networks": "Siga-nos em nossas redes",
+    "Stay updated on our latest news, projects and": "Mantenha-se atualizado sobre nossas últimas notícias, projetos e ",
+    "tips for growing in the digital world": "dicas para crescer no mundo digital.",
+    "READY TO GET STARTED?": "PRONTO PARA COMEÇAR?",
+    "LET'S TAKE THE FIRST": "VAMOS DAR O PRIMEIRO",
+    "STEP TOGETHER!": "PASSO JUNTOS!",
+    "CONTACT US NOW": "ENTRE EM CONTATO CONOSCO AGORA",
+    "faq": {
+        "questions": [
+            {
+                "question": "Quanto tempo vocês levam para responder às consultas?",
+                "answer": "Respondemos dentro das primeiras 24 horas úteis."
+            },
+            {
+                "question": "Posso solicitar uma reunião presencial?",
+                "answer": "Sim, coordenamos reuniões em nosso escritório em Bragado ou reuniões virtuais."
+            },
+            {
+                "question": "Vocês oferecem suporte técnico após a contratação dos serviços?",
+                "answer": "Claro, temos uma equipe dedicada ao suporte técnico."
+            }
+        ]
+    }
+}
